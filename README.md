@@ -11,9 +11,9 @@ Projeto desenvolvido com conceitos básicos de JavaScript, com o propósito de c
 
 # 💻 Tecnologias utilizadas
 
-HTML5
-CSS3
-JavaScript
+- HTML5
+- CSS3
+- JavaScript
 
 # 📋 Como usar
 1. Abra o arquivo index.html no navegador.
